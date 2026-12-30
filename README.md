@@ -1,5 +1,11 @@
 # DatasetRoute 0.1.0
 
+**Copyright © 2026 Jacob Dougherty. All rights reserved.**
+
+This code is public for researchers and testers. For licensing and permissions,
+contact [drop0ne@outlook.com](mailto:drop0ne@outlook.com). I’m open to fair,
+good-faith proposals. [Read the full notice](LICENSE).
+
 Route each byte key to training or validation and a zero-based shard. Assignments
 are stable when records are reordered, retried or appended. Pass the same document,
 user or source ID for every related example to keep that group together. No
